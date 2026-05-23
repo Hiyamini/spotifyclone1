@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <div class="logo">
+        <i class="fa-brands fa-spotify"></i>
+        <span>Spotify</span>
+      </div>
+      <nav>
+        <a href="#" class="active"><i class="fa fa-house"></i> Home</a>
+        <a href="#"><i class="fa fa-search"></i> Search</a>
+        <a href="#"><i class="fa fa-book"></i> Your Library</a>
+      </nav>
+      <div class="playlist-section">
+        <h3>PLAYLISTS</h3>
+        <ul id="playlist">
+          <!-- Songs listed here by JS -->
+        </ul>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <h2 class="section-title">🎵 Featured Songs</h2>
+      <div class="song-grid" id="song-grid">
+        <!-- Song cards added by JS -->
+      </div>
+    </div>
+
+  </div>
+  <!-- Chatbot Button -->
+<div class="chat-btn" id="chat-btn">
+  <i class="fa fa-robot"></i>
+</div>
+
+<!-- Chatbot Box -->
+<div class="chatbot" id="chatbot">
+  <div class="chat-header">
+    <span><i class="fa fa-robot"></i> Music Assistant</span>
+    <i class="fa fa-xmark" id="chat-close"></i>
+  </div>
+  <div class="chat-messages" id="chat-messages">
+    <div class="msg bot">Hey! 👋 Ask me to play a song, or say next, pause, shuffle!</div>
+  </div>
+  <div class="chat-input-area">
+    <input type="text" id="chat-input" placeholder="Type a song name..." />
+    <button id="chat-send"><i class="fa fa-paper-plane"></i></button>
+  </div>
+</div>
+
+  <!-- Bottom Player Bar -->
+  <div class="player">
+
+    <!-- Song Info -->
+    <div class="player-left">
+      <img id="player-cover" src="assets/covers/cover1.jpg" alt="cover" />
+      <div>
+        <p id="player-title">Song Name</p>
+        <p id="player-artist">Artist</p>
+      </div>
+      <i class="fa fa-heart"></i>
+    </div>
+
+    <!-- Controls -->
+    <div class="player-center">
+      <div class="controls">
+        <i class="fa fa-shuffle" id="btn-shuffle"></i>
+        <i class="fa fa-backward-step" id="btn-prev"></i>
+        <i class="fa fa-circle-play play-btn" id="btn-play"></i>
+        <i class="fa fa-forward-step" id="btn-next"></i>
+        <i class="fa fa-repeat" id="btn-repeat"></i>
+      </div>
+      <div class="progress-bar-container">
+        <span id="current-time">0:00</span>
+        <input type="range" id="progress-bar" value="0" min="0" max="100" />
+        <span id="total-time">0:00</span>
+      </div>
+    </div>
+
+    <!-- Volume -->
+    <div class="player-right">
+      <i class="fa fa-volume-high"></i>
+      <input type="range" id="volume-bar" value="80" min="0" max="100" />
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
